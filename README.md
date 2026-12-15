@@ -1,4 +1,4 @@
-# Hi, I'm Hugo Do (`@hugo-engineer`)
+# Hi, I'm Hugo D.
 
 **Cloud Infrastructure, DevOps & Mobile Security Engineer** — 6 years of hands-on production experience across multi-cloud operations, CI/CD automation, Linux hardening, and OWASP MASVS mobile application security.
 
@@ -7,6 +7,9 @@
 - **Engineering Style:** Execution-focused, data-driven, and documentation-first.
 
 ---
+
+<a href="https://daily.dev/hugo_engineer"><img src="https://api.daily.dev/devcards/v2/hmoENBn8p.png?type=wide&r=fwj" width="652" alt="Securitocat's Dev Card"/></a>
+
 
 ## What I Work On
 
