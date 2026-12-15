@@ -8,7 +8,7 @@
 
 ---
 
-<a href="https://daily.dev/hugo_engineer"><img src="https://api.daily.dev/devcards/v2/hmoENBn8p.png?type=wide&r=fwj" width="652" alt="Securitocat's Dev Card"/></a>
+<a href="https://daily.dev/hugo_engineer"><img src="./devcard.png" width="720" alt="Securitocat's Dev Card"/></a>
 
 
 ## What I Work On
